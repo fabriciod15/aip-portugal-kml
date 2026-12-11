@@ -1,1 +1,34 @@
+name: Update AIP KML Daily at 04:00 UTC
 
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-kml:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate updated KML
+        run: python scripts/build_aip_kml.py --sources data/sources.json --output docs/aip_completo.kml
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/aip_completo.kml
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update AIP KML ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
