@@ -1,1 +1,35 @@
-
+{
+  "region_scope": "Mainland Portugal",
+  "aip_items": [
+    {
+      "name": "AIP Base Point Example (LPPT)",
+      "description": "Base AIP item. Replace or add your original KML elements here.",
+      "lon": -9.1359,
+      "lat": 38.7742,
+      "polygon": null
+    }
+  ],
+  "amendments": [
+    {
+      "name": "AMDT Example (AIRAC Update)",
+      "description": "Effective dates and summary of the AIP Amendment. Can be an HTML URL string or a structured object.",
+      "lon": -9.1393,
+      "lat": 38.7223,
+      "polygon": null
+    }
+  ],
+  "supplements": [
+    {
+      "name": "SUP Example (Temporary Area)",
+      "description": "Example polygon [longitude, latitude] in decimal degrees.",
+      "lon": null,
+      "lat": null,
+      "polygon": [
+        [-9.20, 38.70],
+        [-9.10, 38.70],
+        [-9.10, 38.78],
+        [-9.20, 38.78]
+      ]
+    }
+  ]
+}
