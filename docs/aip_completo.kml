@@ -2,7 +2,7 @@
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
   <Document>
     <name>Portugal AIP + Amendments &amp; Supplements</name>
-    <description>Automatically generated on: 2026-12-20 09:48 UTC (daily schedule at 04:00 UTC).</description>
+    <description>Automatically generated on: 2026-12-21 11:20 UTC (daily schedule at 04:00 UTC).</description>
     <Style id="#style_aip">
       <IconStyle>
         <color>ff00aa00</color>
@@ -50,7 +50,7 @@
       <Placemark>
         <name>AIP Base Point Example (LPPT)</name>
         <description>Base AIP item. Replace or add your original KML elements here.
-Updated: 2026-12-20 09:48 UTC</description>
+Updated: 2026-12-21 11:20 UTC</description>
         <styleUrl>#style_aip</styleUrl>
         <Point>
           <coordinates>-9.1359,38.7742,0</coordinates>
@@ -62,7 +62,7 @@ Updated: 2026-12-20 09:48 UTC</description>
       <Placemark>
         <name>AMDT Example (AIRAC Update)</name>
         <description>Effective dates and summary of the AIP Amendment. Can be an HTML URL string or a structured object.
-Updated: 2026-12-20 09:48 UTC</description>
+Updated: 2026-12-21 11:20 UTC</description>
         <styleUrl>#style_amdt</styleUrl>
         <Point>
           <coordinates>-9.1393,38.7223,0</coordinates>
@@ -74,7 +74,7 @@ Updated: 2026-12-20 09:48 UTC</description>
       <Placemark>
         <name>SUP Example (Temporary Area)</name>
         <description>Example polygon [longitude, latitude] in decimal degrees.
-Updated: 2026-12-20 09:48 UTC</description>
+Updated: 2026-12-21 11:20 UTC</description>
         <styleUrl>#style_sup</styleUrl>
         <Polygon>
           <outerBoundaryIs>
